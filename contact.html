@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Contact - The Fon Sawa accounting consulting firm</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f6fa;
+            color: #2a3d66;
+        }
+        header {
+            background: #2a3d66;
+            color: #f7c873;
+            padding: 24px 0 16px 0;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(42, 61, 102, 0.10);
+        }
+        main {
+            max-width: 700px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(42, 61, 102, 0.10);
+        }
+        h2 {
+            color: #2a3d66;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+        .contact-info {
+            margin-bottom: 32px;
+        }
+        .contact-info p {
+            font-size: 1.13em;
+            line-height: 1.7;
+            color: #2a3d66;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        input, textarea {
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+        }
+        button {
+            background: #f7c873;
+            color: #2a3d66;
+            font-weight: bold;
+            padding: 10px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-size: 1em;
+        }
+        button:hover {
+            background: #2a3d66;
+            color: #f7c873;
+        }
+        footer {
+            text-align: center;
+            padding: 18px 0;
+            background: #2a3d66;
+            color: #f7c873;
+            margin-top: 40px;
+            border-radius: 0 0 16px 16px;
+            box-shadow: 0 -2px 12px rgba(42, 61, 102, 0.08);
+        }
+        nav {
+            margin-bottom: 32px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+        }
+        nav ul li a {
+            color: #2a3d66;
+            background: #f7c873;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 18px;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(42, 61, 102, 0.07);
+            transition: color 0.3s, background 0.3s, transform 0.3s;
+        }
+        nav ul li a:hover {
+            color: #f4f6fa;
+            background: #2a3d66;
+            transform: translateY(-4px) scale(1.08);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Contact Us</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#" onclick="localStorage.removeItem('loggedIn'); window.location.href='index.html'; return false;" style="background:#2a3d66;color:#f7c873;">Logout</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Get in Touch</h2>
+        <div class="contact-info">
+            <p>
+                We value your feedback and inquiries. Reach out to us for any questions, support, or partnership opportunities.<br>
+                Email: <strong>info@thefonsawa.com</strong><br>
+                Phone: <strong>+237 681268824</strong>
+            </p>
+        </div>
+        <form>
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy;2025 The Fon Sawa accounting consulting firm</p>
+    </footer>
+</body>
+</html>

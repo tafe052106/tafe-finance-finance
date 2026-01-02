@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Services - The Fon Sawa accounting consulting firm</title>
+    <style>
+        .service-list .service {
+            transition: box-shadow 0.3s, transform 0.3s;
+        }
+        .service-list .service:hover {
+            box-shadow: 0 8px 32px rgba(42, 61, 102, 0.18);
+            transform: scale(1.05);
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1500&q=80') center center/cover no-repeat;
+            color: #2a3d66;
+        }
+        header {
+            background: #2a3d66;
+            color: #f7c873;
+            padding: 24px 0 16px 0;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(42, 61, 102, 0.10);
+        }
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            background: rgba(255,255,255,0.7);
+            padding: 40px 32px;
+            border-radius: 18px;
+            box-shadow: 0 8px 32px rgba(42, 61, 102, 0.10);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+        h2 {
+            color: #2a3d66;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+        .service-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            margin-top: 32px;
+        }
+        .service {
+            flex: 1 1 250px;
+            background: #f4f6fa;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(42, 61, 102, 0.07);
+            padding: 24px;
+            text-align: center;
+        }
+        .service h3 {
+            color: #2a3d66;
+            margin-bottom: 12px;
+        }
+        .service p {
+            color: #2a3d66;
+            font-size: 1em;
+        }
+        footer {
+            text-align: center;
+            padding: 18px 0;
+            background: #2a3d66;
+            color: #f7c873;
+            margin-top: 40px;
+            border-radius: 0 0 16px 16px;
+            box-shadow: 0 -2px 12px rgba(42, 61, 102, 0.08);
+        }
+        nav {
+            margin-bottom: 32px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+        }
+        nav ul li a {
+            color: #2a3d66;
+            background: #f7c873;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 18px;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(42, 61, 102, 0.07);
+            transition: color 0.3s, background 0.3s, transform 0.3s;
+        }
+        nav ul li a:hover {
+            color: #f4f6fa;
+            background: #2a3d66;
+            transform: translateY(-4px) scale(1.08);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Services</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#" onclick="localStorage.removeItem('loggedIn'); window.location.href='index.html'; return false;" style="background:#2a3d66;color:#f7c873;">Logout</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Services We Offer</h2>
+        <div class="service-list">
+            <a href="investment.html" class="service" style="text-decoration:none;">
+                <h3>Investment Management</h3>
+                <p>Grow your wealth with expert advice and tailored investment solutions.</p>
+            </a>
+            <a href="planning.html" class="service" style="text-decoration:none;">
+                <h3>Financial Planning</h3>
+                <p>Plan for your future with our comprehensive financial planning services.</p>
+            </a>
+            <a href="wealth.html" class="service" style="text-decoration:none;">
+                <h3>Wealth Management</h3>
+                <p>Protect and grow your assets with our personalized wealth management strategies.</p>
+            </a>
+            <a href="business.html" class="service" style="text-decoration:none;">
+                <h3>Business Financial Services</h3>
+                <p>Empowering businesses with strategic financial guidance and support.</p>
+            </a>
+            <a href="retirement.html" class="service" style="text-decoration:none;">
+                <h3>Retirement Planning</h3>
+                <p>Secure your future with our expert retirement planning solutions.</p>
+            </a>
+            <a href="tax.html" class="service" style="text-decoration:none;">
+                <h3>Tax Advisory</h3>
+                <p>Optimize your finances with our professional tax advisory services.</p>
+            </a>
+        </div>
+    </main>
+    <footer>
+        <p>&copy;2025 The Fon Sawa accounting consulting firm</p>
+    </footer>
+</body>
+</html>
